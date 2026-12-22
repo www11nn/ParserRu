@@ -1,0 +1,4 @@
+Flask==3.1.2
+Flask-WTF==1.2.2
+beautifulsoup4==4.14.3
+pywebview==5.4
